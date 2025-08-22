@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>not thing</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 60px;
+            color: #fff;
+            text-align: center;
+            text-shadow: 0 0 10px #00e6e6,
+            0 0 20px #00cccc,
+            0 0 40px #009999,
+            0 0 80px #006666;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 5px #00ffff,
+                0 0 10px #00cccc,
+                0 0 20px #009999,
+                0 0 40px #006666;
+            }
+            to {
+                text-shadow: 0 0 20px #00ffff,
+                0 0 40px #00e6e6,
+                0 0 80px #00cccc,
+                0 0 100px #009999;
+            }
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 30px;
+            background: #fff;
+            color: #0072ff;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .btn:hover {
+            background: #0072ff;
+            color: #fff;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+<div style="text-align:center;">
+    <h1>✨ newbie ✨</h1>
+    <button class="btn" onclick="alert('Bạn vừa bấm nút tuyệt vời! 🚀')">
+        Nhấn vào tôi
+    </button>
+</div>
+</body>
+</html>
